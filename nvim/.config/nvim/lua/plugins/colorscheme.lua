@@ -111,6 +111,11 @@ return {
     -- end,
   },
   {
+    "AlexvZyl/nordic.nvim",
+    lazy = false,
+    priority = 1000,
+  },
+  {
 
     "LazyVim/LazyVim",
     opts = {
@@ -125,7 +130,8 @@ return {
       -- colorscheme = "moonfly",
       -- colorscheme = "tokyonight-storm",
       -- colorscheme = "github_dark_default",
-      colorscheme = "vague",
+      -- colorscheme = "vague",
+      colorscheme = "nordic",
     },
   },
 }
