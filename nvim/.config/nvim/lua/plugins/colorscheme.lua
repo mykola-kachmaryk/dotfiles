@@ -129,9 +129,9 @@ return {
       -- colorscheme = "default",
       -- colorscheme = "moonfly",
       -- colorscheme = "tokyonight-storm",
-      -- colorscheme = "github_dark_default",
+      colorscheme = "github_dark_default",
       -- colorscheme = "vague",
-      colorscheme = "nordic",
+      -- colorscheme = "nordic",
     },
   },
 }
