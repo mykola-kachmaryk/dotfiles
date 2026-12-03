@@ -11,7 +11,7 @@ unset plugin
 # remembered in $XDG_STATE_HOME so new shells pick it up.
 _starship_theme_dir="$HOME/.config/starship"
 _starship_theme_state="${XDG_STATE_HOME:-$HOME/.local/state}/starship-theme"
-_starship_theme_fallback=pure   # used when no theme has been chosen yet
+_starship_theme_fallback=catppuccin_rounded   # used when no theme has been chosen yet
 
 _starship_theme_file() {
   [[ $1 == default ]] && print -r -- "$_starship_theme_dir/starship.toml" \
