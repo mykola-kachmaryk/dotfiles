@@ -90,7 +90,6 @@ if OS.mac?
   cask "postman"
   cask "slack"
   cask "tableplus"
-  cask "transmission"
   cask "visual-studio-code"
   cask "vscodium"
   cask "wezterm"
@@ -102,6 +101,7 @@ if OS.mac?
   # cask "nikitabobko/tap/aerospace"
 
   # Fonts
+  cask "font-caskaydia-cove-nerd-font"
   cask "font-jetbrains-mono"
   cask "font-meslo-lg-nerd-font"
 
