@@ -67,10 +67,22 @@ return {
   --     require("onedark").load()
   --   end,
   -- },
+
+  -- {
+  --   "olimorris/onedarkpro.nvim",
+  --   priority = 1000, -- Ensure it loads first
+  -- },
+
   {
-    "olimorris/onedarkpro.nvim",
-    priority = 1000, -- Ensure it loads first
+    "navarasu/onedark.nvim",
+    priority = 1000,
+    config = function()
+      -- vim.o.background = "light"
+      require("onedark").setup({ style = "cool" })
+      require("onedark").load()
+    end,
   },
+
   -- { "EdenEast/darker.nvim" },
   -- { "bluz71/vim-nightfly-colors", name = "nightfly", lazy = false, priority = 1000 },
   -- {
@@ -116,9 +128,16 @@ return {
     priority = 1000,
   },
   {
+    "binhtran432k/dracula.nvim",
+    lazy = false,
+    priority = 1000,
+    opts = {},
+  },
+  {
 
     "LazyVim/LazyVim",
     opts = {
+      -- colorscheme = "dracula",
       -- colorscheme = "catppuccin-frappe",
       -- colorscheme = "catppuccin-mocha",
       -- colorscheme = "catppuccin-macchiato",
@@ -129,7 +148,7 @@ return {
       -- colorscheme = "default",
       -- colorscheme = "moonfly",
       -- colorscheme = "tokyonight-storm",
-      colorscheme = "github_dark_default",
+      -- colorscheme = "github_dark_default",
       -- colorscheme = "vague",
       -- colorscheme = "nordic",
     },

@@ -37,7 +37,6 @@
   "[vue]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
-  "editor.fontSize": 14,
   "editor.fontWeight": "normal",
   "editor.stickyScroll.enabled": false,
   "[typescript]": {
@@ -85,5 +84,5 @@
     ],
   },
   "typescript.updateImportsOnFileMove.enabled": "never",
-  "workbench.colorTheme": "Vague",
+  "workbench.colorTheme": "One Dark",
 }
